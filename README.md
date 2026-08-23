@@ -1,6 +1,6 @@
-## Front-end Developer
+## Product Manager
 
-Feature/a 기능 개발 완료
+Business Planner/Front-End Developer
 
 <!--
 **hsyeong0201/hsyeong0201** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
